@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2026-12-04T01:40:53.203Z",
-  "total": 2598,
+  "generatedAt": "2026-12-05T08:43:12.552Z",
+  "total": 2627,
   "dates": [
+    "2026-12-05",
     "2026-12-04",
     "2026-12-03",
     "2026-12-02",
@@ -31961,6 +31962,366 @@
       "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
       "summary": "Comments",
       "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "sourceName": "Hacker News",
+      "section": "insights",
+      "topics": [],
+      "heatScore": 49.5
+    },
+    {
+      "id": "0de0efae441a",
+      "date": "2026-12-05",
+      "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+      "summary": "阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。",
+      "url": "https://huggingface.co/blog/qwen4",
+      "sourceName": "AI HOT 日报",
+      "section": "models",
+      "topics": [
+        "opensource",
+        "multimodal"
+      ],
+      "heatScore": 76.2
+    },
+    {
+      "id": "c4d257c3bafd",
+      "date": "2026-12-05",
+      "title": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现",
+      "summary": "作者实测 MiniMax 新发布的旗舰大模型 M4，总参数 2.74T、激活参数 66B、上下文 100 万 Token，并将开源。其技术报告《MiniMax M4: 算力约束下的智能前沿》披露用华为昇腾 950DT 跑 2.74T 模型实现单芯片每秒 1589 Token 吞吐，依赖 MSA2 稀疏注意力和 MFl…",
+      "url": "https://mp.weixin.qq.com/s/qhlHNcKoivcWHxsMpLOyzA",
+      "sourceName": "AI HOT 日报",
+      "section": "models",
+      "topics": [
+        "opensource",
+        "infra"
+      ],
+      "heatScore": 76.2
+    },
+    {
+      "id": "aa710ef75bfe",
+      "date": "2026-12-05",
+      "title": "Announcing our partnership with the Republic of Korea",
+      "summary": "Google DeepMind and Korea partner to accelerate scientific breakthroughs using frontier AI models",
+      "url": "https://deepmind.google/blog/announcing-our-partnership-with-the-republic-of-korea",
+      "sourceName": "Google DeepMind Blog",
+      "section": "models",
+      "topics": [],
+      "heatScore": 75.5
+    },
+    {
+      "id": "d05bb7e14b45",
+      "date": "2026-12-05",
+      "title": "Co-Scientist: A multi-agent AI partner to accelerate research",
+      "summary": "Introducing Co-Scientist, a collaborative AI partner built with Gemini to help researchers accelerate scientific breakthroughs.",
+      "url": "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research",
+      "sourceName": "Google DeepMind Blog",
+      "section": "models",
+      "topics": [
+        "agent"
+      ],
+      "heatScore": 74.5
+    },
+    {
+      "id": "65b69fecab74",
+      "date": "2026-12-05",
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "summary": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,...",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models",
+      "sourceName": "NVIDIA Generative AI Blog",
+      "section": "models",
+      "topics": [
+        "infra"
+      ],
+      "heatScore": 73.7
+    },
+    {
+      "id": "08bed371a980",
+      "date": "2026-12-05",
+      "title": "The Gemini app is now available on lower-memory Android devices.",
+      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
+      "sourceName": "Google AI Blog",
+      "section": "models",
+      "topics": [],
+      "heatScore": 71.5
+    },
+    {
+      "id": "3001ed06f016",
+      "date": "2026-12-05",
+      "title": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
+      "summary": "Unsloth 宣布 Qwen4-35B-A3B 可通过 Unsloth Dynamic GGUF 在 18GB 内存上本地运行，并上传了 MLX 量化，支持经 Unsloth Desktop 自动 offload。",
+      "url": "https://x.com/UnslothAI/status/2128672937003917660",
+      "sourceName": "AI HOT 日报",
+      "section": "products",
+      "topics": [],
+      "heatScore": 76.2
+    },
+    {
+      "id": "54a56fee3037",
+      "date": "2026-12-05",
+      "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
+      "summary": "Comfy 官方宣布 Comfy Agent 现已在本地 ComfyUI Desktop 上线，与 Comfy Cloud 使用同一智能体，可基于本地 GPU、模型和自定义节点构建并运行工作流。",
+      "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+      "sourceName": "AI HOT 日报",
+      "section": "products",
+      "topics": [
+        "agent",
+        "infra"
+      ],
+      "heatScore": 76.2
+    },
+    {
+      "id": "eec351c818b3",
+      "date": "2026-12-05",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "sourceName": "Google AI Blog",
+      "section": "products",
+      "topics": [],
+      "heatScore": 73.5
+    },
+    {
+      "id": "323e16a4007d",
+      "date": "2026-12-05",
+      "title": "The latest AI news we announced in November 2026",
+      "summary": "Here are Google’s latest AI updates from November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+      "sourceName": "Google AI Blog",
+      "section": "products",
+      "topics": [],
+      "heatScore": 73.5
+    },
+    {
+      "id": "3cfa61574ee8",
+      "date": "2026-12-05",
+      "title": "How to Carry User Identity Across Federated Kubernetes and AI Platforms",
+      "summary": "Modern AI platforms are no longer a single application behind one login screen. A user may start in a central portal, open a governed dataset, launch a noteboo…",
+      "url": "https://developer.nvidia.com/blog/how-to-carry-user-identity-across-federated-kubernetes-and-ai-platforms",
+      "sourceName": "NVIDIA Generative AI Blog",
+      "section": "products",
+      "topics": [],
+      "heatScore": 72.7
+    },
+    {
+      "id": "3c2f034a19fd",
+      "date": "2026-12-05",
+      "title": "Empowering India’s next generation of innovators with ATL Saathi",
+      "summary": "Google and AIM launched ATL Saathi, a Gemini-powered AI tool empowering Indian educators in robotics labs.",
+      "url": "https://deepmind.google/blog/empowering-indias-next-generation-of-innovators-with-atl-saathi",
+      "sourceName": "Google DeepMind Blog",
+      "section": "products",
+      "topics": [
+        "robotics"
+      ],
+      "heatScore": 71.5
+    },
+    {
+      "id": "e83da0bd59ba",
+      "date": "2026-12-05",
+      "title": "Investing in multi-agent AI safety research",
+      "summary": "Google DeepMind and partners announce a $10M funding call for multi-agent safety research.",
+      "url": "https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research",
+      "sourceName": "Google DeepMind Blog",
+      "section": "industry",
+      "topics": [
+        "funding",
+        "agent",
+        "safety"
+      ],
+      "heatScore": 74.5
+    },
+    {
+      "id": "bc50777d62be",
+      "date": "2026-12-05",
+      "title": "据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%",
+      "summary": "据《华尔街日报》援引知情人士报道，OpenAI 截至 11 月底的年化收入为 500 亿美元，与两个月前基本持平，比内部季度预测低近 20%，主因 GPT-6.2 推出反响平淡，而 9 月发布的 GPT-6 反响良好。",
+      "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says",
+      "sourceName": "AI HOT 日报",
+      "section": "industry",
+      "topics": [],
+      "heatScore": 72.2
+    },
+    {
+      "id": "e1ffff448939",
+      "date": "2026-12-05",
+      "title": "Google DeepMind and A24 announce first-of-its-kind research partnership",
+      "summary": "来自 Google DeepMind Blog 的今日 AI 动态，点击查看完整内容。",
+      "url": "https://deepmind.google/blog/google-deepmind-and-a24-announce-first-of-its-kind-research-partnership",
+      "sourceName": "Google DeepMind Blog",
+      "section": "industry",
+      "topics": [],
+      "heatScore": 68.5
+    },
+    {
+      "id": "025818354759",
+      "date": "2026-12-05",
+      "title": "Introducing NV-Reason-CT Open 3D CT VLM for Radiologist Chain-of-Thought Reasoning",
+      "summary": "Radiology AI has made remarkable strides in detecting abnormalities across chest X-rays, pathology slides, and 2D scans. Yet one of the most clinically rich an…",
+      "url": "https://developer.nvidia.com/blog/introducing-nv-reason-ct-open-3d-ct-vlm-for-radiologist-chain-of-thought-reasoning",
+      "sourceName": "NVIDIA Generative AI Blog",
+      "section": "industry",
+      "topics": [],
+      "heatScore": 65.7
+    },
+    {
+      "id": "578f4c00edbe",
+      "date": "2026-12-05",
+      "title": "Accelerating discovery in India through AI-powered science and education",
+      "summary": "Google DeepMind brings National Partnerships for AI initiative to India, scaling AI for science and education",
+      "url": "https://deepmind.google/blog/accelerating-discovery-in-india-through-ai-powered-science-and-education",
+      "sourceName": "Google DeepMind Blog",
+      "section": "industry",
+      "topics": [],
+      "heatScore": 60.5
+    },
+    {
+      "id": "58a40deed990",
+      "date": "2026-12-05",
+      "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
+      "summary": "彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。",
+      "url": "https://www.ithome.com/1/037/328.htm",
+      "sourceName": "AI HOT 日报",
+      "section": "industry",
+      "topics": [],
+      "heatScore": 60.2
+    },
+    {
+      "id": "6f74c6100251",
+      "date": "2026-12-05",
+      "title": "Measuring progress toward AGI: A cognitive framework",
+      "summary": "We’re introducing a framework to measure progress toward AGI, and launching a Kaggle hackathon to build the relevant evaluations.",
+      "url": "https://deepmind.google/blog/measuring-progress-toward-agi-a-cognitive-framework",
+      "sourceName": "Google DeepMind Blog",
+      "section": "papers",
+      "topics": [
+        "funding",
+        "benchmark"
+      ],
+      "heatScore": 75.5
+    },
+    {
+      "id": "57bb43d1ff0e",
+      "date": "2026-12-05",
+      "title": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver",
+      "summary": "腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。",
+      "url": "https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A",
+      "sourceName": "AI HOT 日报",
+      "section": "papers",
+      "topics": [
+        "opensource",
+        "benchmark",
+        "agent"
+      ],
+      "heatScore": 75.2
+    },
+    {
+      "id": "3baef6888aa2",
+      "date": "2026-12-05",
+      "title": "Introducing Tool Retrieval in the Gemini API",
+      "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
+      "sourceName": "Google AI Blog",
+      "section": "papers",
+      "topics": [
+        "benchmark",
+        "agent"
+      ],
+      "heatScore": 70.5
+    },
+    {
+      "id": "0443cac45840",
+      "date": "2026-12-05",
+      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+      "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+      "url": "https://deepmind.google/blog/introducing-alphaproof-code",
+      "sourceName": "Google DeepMind Blog",
+      "section": "papers",
+      "topics": [
+        "agent"
+      ],
+      "heatScore": 67.5
+    },
+    {
+      "id": "10c341ded467",
+      "date": "2026-12-05",
+      "title": "Introducing SynthID Bio",
+      "summary": "Proof of concept for watermarking AI-generated proteins while preserving biological function.",
+      "url": "https://deepmind.google/blog/introducing-synthid-bio",
+      "sourceName": "Google DeepMind Blog",
+      "section": "papers",
+      "topics": [],
+      "heatScore": 67.5
+    },
+    {
+      "id": "6df3a92ec5c8",
+      "date": "2026-12-05",
+      "title": "Advancing Private AI Compute with secure, server-side memory",
+      "summary": "Introducing private, server-side memory to Private AI Compute for personal AI.",
+      "url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory",
+      "sourceName": "Google DeepMind Blog",
+      "section": "papers",
+      "topics": [],
+      "heatScore": 67.5
+    },
+    {
+      "id": "75dc3bd76b60",
+      "date": "2026-12-05",
+      "title": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史",
+      "summary": "OpenRouter 用 12 个合成会话、8 个精确问答和 Claude Haiku 5.5、GPT-6 Luna、DeepSeek V4.1 Flash 三款模型，对比全量历史、摘要笔记、检索、笔记加检索四种记忆设计。",
+      "url": "https://openrouter.ai/blog/tutorials/agent-memory",
+      "sourceName": "AI HOT 日报",
+      "section": "insights",
+      "topics": [
+        "agent"
+      ],
+      "heatScore": 60.2
+    },
+    {
+      "id": "d38af08203e8",
+      "date": "2026-12-05",
+      "title": "How NVIDIA Uses AI Agents to Streamline AI Factory Operations",
+      "summary": "As GPU clusters scale, operations span compute, network, hardware, and scheduling. Site reliability engineers (SREs) often have to examine multiple dashboards.…",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-uses-ai-agents-to-streamline-ai-factory-operations",
+      "sourceName": "NVIDIA Generative AI Blog",
+      "section": "insights",
+      "topics": [
+        "agent",
+        "infra"
+      ],
+      "heatScore": 58.7
+    },
+    {
+      "id": "518596e1386d",
+      "date": "2026-12-05",
+      "title": "How to Use AI Agents to Prepare 3D Scenes for Simulation",
+      "summary": "Agentic AI workflows can be used to prepare and validate digital twins for physical AI systems. Agents can inspect 3D scenes, author simulation-relevant data i…",
+      "url": "https://developer.nvidia.com/blog/how-to-use-ai-agents-to-prepare-3d-scenes-for-simulation",
+      "sourceName": "NVIDIA Generative AI Blog",
+      "section": "insights",
+      "topics": [
+        "agent"
+      ],
+      "heatScore": 58.7
+    },
+    {
+      "id": "932a0b1719be",
+      "date": "2026-12-05",
+      "title": "How to Train a Cross-Embodiment Robot Navigation Policy with AI Agents",
+      "summary": "Navigation enables a robot to turn perception and motion into purposeful autonomy. Unlike locomotion, which produces stable movement, navigation must be used t…",
+      "url": "https://developer.nvidia.com/blog/how-to-train-a-cross-embodiment-robot-navigation-policy-with-ai-agents",
+      "sourceName": "NVIDIA Generative AI Blog",
+      "section": "insights",
+      "topics": [
+        "agent",
+        "robotics"
+      ],
+      "heatScore": 58.7
+    },
+    {
+      "id": "9c3d40a34ff6",
+      "date": "2026-12-05",
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "summary": "Comments",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
       "sourceName": "Hacker News",
       "section": "insights",
       "topics": [],
