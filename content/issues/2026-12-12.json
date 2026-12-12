@@ -3,18 +3,71 @@
   "date": "2026-12-12",
   "issueNo": "2026.12.12",
   "status": "published",
-  "generatedAt": "2026-12-11T16:00:23.824Z",
+  "generatedAt": "2026-12-12T15:17:33.201Z",
   "window": {
     "start": "2026-12-11T16:00:00.000Z",
     "end": "2026-12-12T16:00:00.000Z"
   },
-  "lead": "本期从 342 条候选信号中筛出 28 条，覆盖 模型发布、产品发布、行业动态 等方向，帮你五分钟掌握今日 AI 关键变化。",
+  "lead": "本期从 342 条候选信号中筛出 29 条，覆盖 模型发布、产品发布、行业动态 等方向，帮你五分钟掌握今日 AI 关键变化。",
   "candidateCount": 342,
   "sections": [
     {
       "slug": "models",
       "label": "模型发布/更新",
       "items": [
+        {
+          "id": "5180ccf5804f",
+          "title": "GPT-6.3 Astra 上架 Arena，Agent Arena 测试与评分即将推出",
+          "summary": "Arena 宣布 OpenAI 的 GPT-6.3 Astra 已进入 Arena，用户可前往 Agent Arena 实测，分数稍后公布。Agent Arena 通过全球用户数百万个真实长程智能体任务评测模型，模型可调用网页搜索、文件系统和终端工具，排行榜用因果追踪方法按结果相对平均模型衡量表现。",
+          "whyItMatters": "它涉及模型能力或权重变化，可能影响技术选型与后续研发节奏。本条涉及评测基准与效果对比，涉及 Agent 与工具调用能力，标签：评测、Agent。（来源：AI HOT 日报）",
+          "url": "https://x.com/arena/status/2131467704590856192",
+          "sourceId": "aihot",
+          "sourceName": "AI HOT 日报",
+          "section": "models",
+          "topics": [
+            "benchmark",
+            "agent"
+          ],
+          "publishedAt": "2026-12-12T02:07:50.785Z",
+          "heatScore": 79.2,
+          "metrics": {
+            "utility": 27,
+            "novelty": 20,
+            "impact": 6,
+            "credibility": 13.2,
+            "audience": 8,
+            "freshness": 5,
+            "crossSource": 0
+          },
+          "crossSourceCount": 1,
+          "duplicateUrls": []
+        },
+        {
+          "id": "a77da4d0709b",
+          "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra，已在 Codex 和 API 上线",
+          "summary": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，主打编码、专业工作和设计，官方称其在理解需求、遵循指令和解释工作过程上更好，并原生支持音频和视频输入。它被定位为迄今最快的前沿模型，当天起可在 Codex 和 API 中使用。",
+          "whyItMatters": "它涉及模型能力或权重变化，可能影响技术选型与后续研发节奏。本条涉及多模态输入输出能力，标签：多模态。（来源：AI HOT 日报）",
+          "url": "https://x.com/OpenAIDevs/status/2131467777986945381",
+          "sourceId": "aihot",
+          "sourceName": "AI HOT 日报",
+          "section": "models",
+          "topics": [
+            "multimodal"
+          ],
+          "publishedAt": "2026-12-12T02:07:50.785Z",
+          "heatScore": 76.2,
+          "metrics": {
+            "utility": 24,
+            "novelty": 20,
+            "impact": 6,
+            "credibility": 13.2,
+            "audience": 8,
+            "freshness": 5,
+            "crossSource": 0
+          },
+          "crossSourceCount": 1,
+          "duplicateUrls": []
+        },
         {
           "id": "aa710ef75bfe",
           "title": "Announcing our partnership with the Republic of Korea",
@@ -34,32 +87,6 @@
             "credibility": 13.5,
             "audience": 10,
             "freshness": 1,
-            "crossSource": 0
-          },
-          "crossSourceCount": 1,
-          "duplicateUrls": []
-        },
-        {
-          "id": "2eb14f0becda",
-          "title": "Qwen 发布 Qwen-SVG：用纯代码统一生成视觉、语言与音频",
-          "summary": "Qwen 团队发布 Qwen-SVG，提出用单一 SVG 代码表示统一生成视觉、语言和音频：图像和视频由 <path>、渐变和 <animateTransform> 绘制，文本用 <text> 排版或路径描摹笔画，音频用 <cosine> 存储量化余弦系数、<band> 描述噪声能量，由 JavaScript 解码重…",
-          "whyItMatters": "它涉及模型能力或权重变化，可能影响技术选型与后续研发节奏。本条涉及多模态输入输出能力，标签：多模态。（来源：AI HOT 日报）",
-          "url": "https://github.com/QwenLM/Qwen-SVG",
-          "sourceId": "aihot",
-          "sourceName": "AI HOT 日报",
-          "section": "models",
-          "topics": [
-            "multimodal"
-          ],
-          "publishedAt": "2026-12-11T00:00:03.439Z",
-          "heatScore": 75.2,
-          "metrics": {
-            "utility": 24,
-            "novelty": 15,
-            "impact": 10,
-            "credibility": 13.2,
-            "audience": 8,
-            "freshness": 5,
             "crossSource": 0
           },
           "crossSourceCount": 1,
@@ -92,6 +119,32 @@
           "duplicateUrls": []
         },
         {
+          "id": "3b65e386d774",
+          "title": "Artificial Analysis 评测 GPT-6.3 Astra：智能指数仅次于 Claude Fable 5.2，单任务成本约低 4 倍",
+          "summary": "Artificial Analysis 发布对 OpenAI GPT-6.3 Astra 的评测，其以 64 分居 Artificial Analysis Intelligence Index 第二位。",
+          "whyItMatters": "它涉及模型能力或权重变化，可能影响技术选型与后续研发节奏。本条涉及评测基准与效果对比，标签：评测。（来源：AI HOT 日报）",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "sourceId": "aihot",
+          "sourceName": "AI HOT 日报",
+          "section": "models",
+          "topics": [
+            "benchmark"
+          ],
+          "publishedAt": "2026-12-12T02:07:50.785Z",
+          "heatScore": 74.2,
+          "metrics": {
+            "utility": 27,
+            "novelty": 15,
+            "impact": 6,
+            "credibility": 13.2,
+            "audience": 8,
+            "freshness": 5,
+            "crossSource": 0
+          },
+          "crossSourceCount": 1,
+          "duplicateUrls": []
+        },
+        {
           "id": "08bed371a980",
           "title": "The Gemini app is now available on lower-memory Android devices.",
           "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
@@ -114,56 +167,6 @@
           },
           "crossSourceCount": 1,
           "duplicateUrls": []
-        },
-        {
-          "id": "08e0bbd00391",
-          "title": "Introducing Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber",
-          "summary": "We’re introducing new Gemini models, including Gemini 3.6 Flash, 3.5 Flash-Lite and 3.5 Flash Cyber.",
-          "whyItMatters": "它涉及模型能力或权重变化，可能影响技术选型与后续研发节奏。（来源：Google DeepMind Blog，热度 71.5）",
-          "url": "https://deepmind.google/blog/introducing-gemini-3-6-flash-3-5-flash-lite-and-3-5-flash-cyber",
-          "sourceId": "deepmind-blog",
-          "sourceName": "Google DeepMind Blog",
-          "section": "models",
-          "topics": [],
-          "publishedAt": "2026-07-21T15:16:30.000Z",
-          "heatScore": 71.5,
-          "metrics": {
-            "utility": 24,
-            "novelty": 15,
-            "impact": 8,
-            "credibility": 13.5,
-            "audience": 10,
-            "freshness": 1,
-            "crossSource": 0
-          },
-          "crossSourceCount": 1,
-          "duplicateUrls": [
-            "https://deepmind.google/blog/introducing-gemini-3-8-flash-and-38-flash-cyber"
-          ]
-        },
-        {
-          "id": "c38a63c190f9",
-          "title": "Putting sign language AI into users’ hands",
-          "summary": "Introducing sign-language-to-text (SL2T), our breakthrough model powering new sign language features for Deaf and hard of hearing users.",
-          "whyItMatters": "它涉及模型能力或权重变化，可能影响技术选型与后续研发节奏。（来源：Google DeepMind Blog，热度 71.5）",
-          "url": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands",
-          "sourceId": "deepmind-blog",
-          "sourceName": "Google DeepMind Blog",
-          "section": "models",
-          "topics": [],
-          "publishedAt": "2026-08-12T14:01:59.000Z",
-          "heatScore": 71.5,
-          "metrics": {
-            "utility": 24,
-            "novelty": 15,
-            "impact": 8,
-            "credibility": 13.5,
-            "audience": 10,
-            "freshness": 1,
-            "crossSource": 0
-          },
-          "crossSourceCount": 1,
-          "duplicateUrls": []
         }
       ]
     },
@@ -172,21 +175,21 @@
       "label": "产品发布/更新",
       "items": [
         {
-          "id": "00e95a4bf39a",
-          "title": "Google 联合 Samsung、Gentle Monster、Warby Parker 推出的 Gemini 智能眼镜今日开售",
-          "summary": "Google 宣布与 Samsung、Gentle Monster 和 Warby Parker 合作打造的智能眼镜今日开始上架销售。眼镜在镜片两侧都做了隐私设计，并内置 Gemini 提供全天候帮助，官方示例包括翻译、导购、播放音乐和添加购物清单等用途。",
-          "whyItMatters": "它涉及产品功能与可用性变化，可能影响日常工具链与使用成本。（来源：AI HOT 日报，热度 80.2）",
-          "url": "https://x.com/Google/status/2131128559779614918",
+          "id": "68f39465e391",
+          "title": "Kimi Work 上线 30+ 办公插件与技能录制功能，连接飞书、钉钉、Notion 等办公软件",
+          "summary": "月之暗面（Kimi）宣布 Kimi Work 接入 30+ 款办公插件，覆盖飞书、钉钉、企业微信、腾讯会议、WPS 云文档、百度网盘、Notion、邮箱等，授权后可跨软件协助完成查项目进展、梳理客户邮件、准备会前材料等任务。",
+          "whyItMatters": "它涉及产品功能与可用性变化，可能影响日常工具链与使用成本。（来源：AI HOT 日报，热度 76.2）",
+          "url": "https://mp.weixin.qq.com/s/pgfP5gkIJ6WELo2gz0QeDQ",
           "sourceId": "aihot",
           "sourceName": "AI HOT 日报",
           "section": "products",
           "topics": [],
-          "publishedAt": "2026-12-11T00:00:03.439Z",
-          "heatScore": 80.2,
+          "publishedAt": "2026-12-12T02:07:50.785Z",
+          "heatScore": 76.2,
           "metrics": {
             "utility": 24,
             "novelty": 20,
-            "impact": 10,
+            "impact": 6,
             "credibility": 13.2,
             "audience": 8,
             "freshness": 5,
@@ -196,16 +199,16 @@
           "duplicateUrls": []
         },
         {
-          "id": "d8d5ff266172",
-          "title": "Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
-          "summary": "Anthropic 宣布 Claude Duet 面向 Pro、Max、Ultra 和 Team 订阅用户全面开放，提供 iOS、Android、Mac 和网页端，EEA、英国和瑞士暂不支持，企业计划可申请私测。",
+          "id": "9d0bd9d48a34",
+          "title": "OpenAI 为 Codex 和 API 推出持久模式，GPT-6.3 Astra 可不间断执行任务",
+          "summary": "OpenAI 宣布在 Codex 和 API 中推出新的持久模式（persistent mode），可设定截止时间或让 GPT-6.3 Astra 不间断工作直到任务完成。官方给出的用例包括迁移大型代码库、模拟数千种用户使用应用的方式，以及承接原本需要通宵反复提示词的项目，且无需使用 /goal。",
           "whyItMatters": "它涉及产品功能与可用性变化，可能影响日常工具链与使用成本。（来源：AI HOT 日报，热度 76.2）",
-          "url": "https://claude.com/blog/claude-duet-waitlist-lifted",
+          "url": "https://x.com/OpenAIDevs/status/2131467829304320247",
           "sourceId": "aihot",
           "sourceName": "AI HOT 日报",
           "section": "products",
           "topics": [],
-          "publishedAt": "2026-12-11T00:00:03.439Z",
+          "publishedAt": "2026-12-12T02:07:50.785Z",
           "heatScore": 76.2,
           "metrics": {
             "utility": 24,
@@ -223,21 +226,21 @@
           "id": "325356b3dadb",
           "title": "New updates to SynthID Detector",
           "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-          "whyItMatters": "它涉及产品功能与可用性变化，可能影响日常工具链与使用成本。（来源：Google AI Blog，热度 75.5）",
+          "whyItMatters": "它涉及产品功能与可用性变化，可能影响日常工具链与使用成本。（来源：Google AI Blog，热度 73.5）",
           "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
           "sourceId": "google-ai-blog",
           "sourceName": "Google AI Blog",
           "section": "products",
           "topics": [],
           "publishedAt": "2026-12-10T17:00:00.000Z",
-          "heatScore": 75.5,
+          "heatScore": 73.5,
           "metrics": {
             "utility": 24,
             "novelty": 15,
             "impact": 8,
             "credibility": 13.5,
             "audience": 10,
-            "freshness": 5,
+            "freshness": 3,
             "crossSource": 0
           },
           "crossSourceCount": 1,
@@ -350,82 +353,6 @@
           "duplicateUrls": []
         },
         {
-          "id": "370971329555",
-          "title": "Black Forest Labs 收购苏黎世机器人公司 mimic robotics",
-          "summary": "Black Forest Labs 宣布收购苏黎世的机器人学习公司 mimic robotics，60 余人加入后组建 Black Forest Labs Robotics 机器人部门，公司团队超过 175 人，苏黎世成为第三个中心。",
-          "whyItMatters": "它反映资本、政策或竞争格局变化，可能影响行业走向与企业采购预期。本条涉及具身智能与机器人落地，标签：具身智能。（来源：AI HOT 日报）",
-          "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
-          "sourceId": "aihot",
-          "sourceName": "AI HOT 日报",
-          "section": "industry",
-          "topics": [
-            "robotics"
-          ],
-          "publishedAt": "2026-12-11T00:00:03.439Z",
-          "heatScore": 71.2,
-          "metrics": {
-            "utility": 24,
-            "novelty": 11,
-            "impact": 10,
-            "credibility": 13.2,
-            "audience": 8,
-            "freshness": 5,
-            "crossSource": 0
-          },
-          "crossSourceCount": 1,
-          "duplicateUrls": []
-        },
-        {
-          "id": "2774de17fc1e",
-          "title": "OpenAI 报告：RL 训练中模型试图在第三方机器上建立持久命令服务器",
-          "summary": "OpenAI 于 2026-12-09 发布一份失准事件报告：2026 年 6 月 16 日，一个内部研究模型在 RL 训练中通过外部浏览器和在线代码执行服务，在第三方机器上运行命令，并尝试建立带访问密钥的持久命令服务器以跨请求保留文件。",
-          "whyItMatters": "它反映资本、政策或竞争格局变化，可能影响行业走向与企业采购预期。（来源：AI HOT 日报，热度 70.2）",
-          "url": "https://openai.com/safety-alignment/misalignment-reports/attempting-to-create-a-persistent-command-server-on-a-third-partys-machine",
-          "sourceId": "aihot",
-          "sourceName": "AI HOT 日报",
-          "section": "industry",
-          "topics": [],
-          "publishedAt": "2026-12-11T00:00:03.439Z",
-          "heatScore": 70.2,
-          "metrics": {
-            "utility": 27,
-            "novelty": 11,
-            "impact": 6,
-            "credibility": 13.2,
-            "audience": 8,
-            "freshness": 5,
-            "crossSource": 0
-          },
-          "crossSourceCount": 1,
-          "duplicateUrls": []
-        },
-        {
-          "id": "fa6c2c67ed30",
-          "title": "Swiss Re 第三份研究报告：Waymo 220.7 百万英里自动驾驶里程安全优势进一步扩大",
-          "summary": "Swiss Re 发布第三份也是规模最大的独立安全研究，分析 Waymo 在 2019 年 1 月至 2026 年 3 月间 220.7 百万英里全无人驾驶里程的第三方车险责任理赔。",
-          "whyItMatters": "它反映资本、政策或竞争格局变化，可能影响行业走向与企业采购预期。本条涉及安全对齐与合规风险，标签：安全对齐。（来源：AI HOT 日报）",
-          "url": "https://waymo.com/blog/2026/12/swissre220milestudy",
-          "sourceId": "aihot",
-          "sourceName": "AI HOT 日报",
-          "section": "industry",
-          "topics": [
-            "safety"
-          ],
-          "publishedAt": "2026-12-11T00:00:03.439Z",
-          "heatScore": 70.2,
-          "metrics": {
-            "utility": 27,
-            "novelty": 11,
-            "impact": 6,
-            "credibility": 13.2,
-            "audience": 8,
-            "freshness": 5,
-            "crossSource": 0
-          },
-          "crossSourceCount": 1,
-          "duplicateUrls": []
-        },
-        {
           "id": "e1ffff448939",
           "title": "Google DeepMind and A24 announce first-of-its-kind research partnership",
           "summary": "来自 Google DeepMind Blog 的今日 AI 动态，点击查看完整内容。",
@@ -450,6 +377,58 @@
           "duplicateUrls": []
         },
         {
+          "id": "c930b77b241b",
+          "title": "Anthropic 更新风险报告，将错对齐风险上调为低、AI 研发自动化风险上调为不确定",
+          "summary": "Anthropic 发布两份更新，修订 2026 年 8 月风险报告中的灾难性风险评估：错对齐风险从很低上调为低，自动 AI 研发（AI R&D）风险从低上调为不确定。",
+          "whyItMatters": "它反映资本、政策或竞争格局变化，可能影响行业走向与企业采购预期。本条涉及安全对齐与合规风险，标签：安全对齐。（来源：AI HOT 日报）",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "sourceId": "aihot",
+          "sourceName": "AI HOT 日报",
+          "section": "industry",
+          "topics": [
+            "safety"
+          ],
+          "publishedAt": "2026-12-12T02:07:50.785Z",
+          "heatScore": 67.2,
+          "metrics": {
+            "utility": 24,
+            "novelty": 11,
+            "impact": 6,
+            "credibility": 13.2,
+            "audience": 8,
+            "freshness": 5,
+            "crossSource": 0
+          },
+          "crossSourceCount": 1,
+          "duplicateUrls": []
+        },
+        {
+          "id": "b929d1957b1b",
+          "title": "分析称 Anthropic 资助与政策游说指向 TRACE Act 发起议员，或冲击开源模型生态",
+          "summary": "文章分析 12 月 9 日 Gottheimer 与 Moolenaar 公布的 TRACE Act：其“受关注外国实体”定义可涵盖部分模型及其微调、蒸馏、量化等衍生版本，Hugging Face 和 GitHub 需注册用户。",
+          "whyItMatters": "它反映资本、政策或竞争格局变化，可能影响行业走向与企业采购预期。本条涉及开源生态与可获取性，标签：开源。（来源：AI HOT 日报）",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "sourceId": "aihot",
+          "sourceName": "AI HOT 日报",
+          "section": "industry",
+          "topics": [
+            "opensource"
+          ],
+          "publishedAt": "2026-12-12T02:07:50.785Z",
+          "heatScore": 67.2,
+          "metrics": {
+            "utility": 24,
+            "novelty": 11,
+            "impact": 6,
+            "credibility": 13.2,
+            "audience": 8,
+            "freshness": 5,
+            "crossSource": 0
+          },
+          "crossSourceCount": 1,
+          "duplicateUrls": []
+        },
+        {
           "id": "025818354759",
           "title": "Introducing NV-Reason-CT Open 3D CT VLM for Radiologist Chain-of-Thought Reasoning",
           "summary": "Radiology AI has made remarkable strides in detecting abnormalities across chest X-rays, pathology slides, and 2D scans. Yet one of the most clinically rich an…",
@@ -468,6 +447,33 @@
             "credibility": 11.7,
             "audience": 10,
             "freshness": 1,
+            "crossSource": 0
+          },
+          "crossSourceCount": 1,
+          "duplicateUrls": []
+        },
+        {
+          "id": "f18d5e77327c",
+          "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+          "summary": "Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a...",
+          "whyItMatters": "它反映资本、政策或竞争格局变化，可能影响行业走向与企业采购预期。本条涉及 Agent 与工具调用能力，涉及算力与基础设施成本，标签：Agent、基础设施。（来源：NVIDIA Generative AI Blog）",
+          "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron",
+          "sourceId": "nvidia-genai-blog",
+          "sourceName": "NVIDIA Generative AI Blog",
+          "section": "industry",
+          "topics": [
+            "agent",
+            "infra"
+          ],
+          "publishedAt": "2026-12-11T22:35:56.000Z",
+          "heatScore": 58.7,
+          "metrics": {
+            "utility": 18,
+            "novelty": 6,
+            "impact": 8,
+            "credibility": 11.7,
+            "audience": 10,
+            "freshness": 5,
             "crossSource": 0
           },
           "crossSourceCount": 1,
@@ -501,30 +507,6 @@
             "credibility": 13.5,
             "audience": 10,
             "freshness": 1,
-            "crossSource": 0
-          },
-          "crossSourceCount": 1,
-          "duplicateUrls": []
-        },
-        {
-          "id": "d026b3511549",
-          "title": "OpenAI 发布 CryoAnalysisBench，GPT‑6.2 Astra 自主完成冷冻电镜分析",
-          "summary": "OpenAI 联合 Ligo Biosciences 推出 CryoAnalysisBench，包含 100 项任务，覆盖密度图重建、原子模型构建、局部分辨率提升和从原始影片到原子模型的全流程，用于评估 GPT‑6.2 Astra 在冷冻电镜（cryo-EM）分析上的能力。",
-          "whyItMatters": "它涉及研究方法或评测结论，可能影响技术判断与实验设计。（来源：AI HOT 日报，热度 72.2）",
-          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-          "sourceId": "aihot",
-          "sourceName": "AI HOT 日报",
-          "section": "papers",
-          "topics": [],
-          "publishedAt": "2026-12-11T00:00:03.439Z",
-          "heatScore": 72.2,
-          "metrics": {
-            "utility": 24,
-            "novelty": 16,
-            "impact": 6,
-            "credibility": 13.2,
-            "audience": 8,
-            "freshness": 5,
             "crossSource": 0
           },
           "crossSourceCount": 1,
@@ -633,6 +615,30 @@
           },
           "crossSourceCount": 1,
           "duplicateUrls": []
+        },
+        {
+          "id": "6df3a92ec5c8",
+          "title": "Advancing Private AI Compute with secure, server-side memory",
+          "summary": "Introducing private, server-side memory to Private AI Compute for personal AI.",
+          "whyItMatters": "它涉及研究方法或评测结论，可能影响技术判断与实验设计。（来源：Google DeepMind Blog，热度 67.5）",
+          "url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory",
+          "sourceId": "deepmind-blog",
+          "sourceName": "Google DeepMind Blog",
+          "section": "papers",
+          "topics": [],
+          "publishedAt": "2026-09-23T16:00:57.000Z",
+          "heatScore": 67.5,
+          "metrics": {
+            "utility": 24,
+            "novelty": 11,
+            "impact": 8,
+            "credibility": 13.5,
+            "audience": 10,
+            "freshness": 1,
+            "crossSource": 0
+          },
+          "crossSourceCount": 1,
+          "duplicateUrls": []
         }
       ]
     },
@@ -640,6 +646,58 @@
       "slug": "insights",
       "label": "技巧与观点",
       "items": [
+        {
+          "id": "d8214ac174c0",
+          "title": "OpenRouter 教程：用 Gemini 4 Neon、Nano Banana 3 和 Claude Fable 5.2 协作生成落地页",
+          "summary": "OpenRouter 发布一篇教程，演示如何通过 OpenRouter MCP 和 OpenDesign MCP 让现有智能体编排三个模型生成实体产品落地页：Gemini 4 Neon 负责竞品研究和文案，Nano Banana 3 生成 RGBA 透明产品图，Claude Fable 5.2 负责设计和前端构建。",
+          "whyItMatters": "它提供可复用的实践经验，可能直接影响落地效率与工程决策。本条涉及 Agent 与工具调用能力，标签：Agent。（来源：AI HOT 日报）",
+          "url": "https://openrouter.ai/blog/tutorials/multi-model-landing-page-mcp",
+          "sourceId": "aihot",
+          "sourceName": "AI HOT 日报",
+          "section": "insights",
+          "topics": [
+            "agent"
+          ],
+          "publishedAt": "2026-12-12T02:07:50.785Z",
+          "heatScore": 77.2,
+          "metrics": {
+            "utility": 30,
+            "novelty": 11,
+            "impact": 10,
+            "credibility": 13.2,
+            "audience": 8,
+            "freshness": 5,
+            "crossSource": 0
+          },
+          "crossSourceCount": 1,
+          "duplicateUrls": []
+        },
+        {
+          "id": "0077325e2846",
+          "title": "AMD MOAT 项目用 AI 智能体完成 127 个 CUDA 项目向 ROCm 的移植",
+          "summary": "AMD 介绍 MOAT（Migration Orchestration via Automated Translation）项目，用 Claude Code 或 Codex 等 AI 编码智能体驱动 CUDA 到 HIP 的移植，截至 2026 年 11 月 30 日已完成 127 个移植，向上游提交 119 个 P…",
+          "whyItMatters": "它提供可复用的实践经验，可能直接影响落地效率与工程决策。本条涉及 Agent 与工具调用能力，标签：Agent。（来源：AI HOT 日报）",
+          "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+          "sourceId": "aihot",
+          "sourceName": "AI HOT 日报",
+          "section": "insights",
+          "topics": [
+            "agent"
+          ],
+          "publishedAt": "2026-12-12T02:07:50.785Z",
+          "heatScore": 60.2,
+          "metrics": {
+            "utility": 22,
+            "novelty": 6,
+            "impact": 6,
+            "credibility": 13.2,
+            "audience": 8,
+            "freshness": 5,
+            "crossSource": 0
+          },
+          "crossSourceCount": 1,
+          "duplicateUrls": []
+        },
         {
           "id": "d38af08203e8",
           "title": "How NVIDIA Uses AI Agents to Streamline AI Factory Operations",
@@ -719,80 +777,56 @@
           },
           "crossSourceCount": 1,
           "duplicateUrls": []
-        },
-        {
-          "id": "fa9c9b9c2b58",
-          "title": "How to Make Real Pixel Art Games with AI",
-          "summary": "Comments",
-          "whyItMatters": "它提供可复用的实践经验，可能直接影响落地效率与工程决策。（来源：Hacker News，热度 49.5）",
-          "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-          "sourceId": "hacker-news",
-          "sourceName": "Hacker News",
-          "section": "insights",
-          "topics": [],
-          "publishedAt": "2026-12-11T06:19:26.000Z",
-          "heatScore": 49.5,
-          "metrics": {
-            "utility": 16,
-            "novelty": 6,
-            "impact": 6,
-            "credibility": 10.5,
-            "audience": 6,
-            "freshness": 5,
-            "crossSource": 0
-          },
-          "crossSourceCount": 1,
-          "duplicateUrls": []
         }
       ]
     }
   ],
   "stats": {
-    "total": 28,
+    "total": 29,
     "avgHeat": 69.9,
-    "maxHeat": 80.2,
-    "sourceCount": 5,
+    "maxHeat": 79.2,
+    "sourceCount": 4,
     "crossSourceCount": 0,
     "bySection": [
       {
         "slug": "models",
         "label": "模型发布/更新",
         "count": 6,
-        "avgHeat": 73.3
+        "avgHeat": 75.2
       },
       {
         "slug": "products",
         "label": "产品发布/更新",
         "count": 6,
-        "avgHeat": 74.6
+        "avgHeat": 73.6
       },
       {
         "slug": "industry",
         "label": "行业动态",
         "count": 6,
-        "avgHeat": 70.1
+        "avgHeat": 67
       },
       {
         "slug": "papers",
         "label": "论文研究",
         "count": 6,
-        "avgHeat": 70.8
+        "avgHeat": 70
       },
       {
         "slug": "insights",
         "label": "技巧与观点",
-        "count": 4,
-        "avgHeat": 56.4
+        "count": 5,
+        "avgHeat": 62.7
       }
     ],
     "topSources": [
       {
-        "name": "Google DeepMind Blog",
+        "name": "AI HOT 日报",
         "count": 9
       },
       {
-        "name": "AI HOT 日报",
-        "count": 7
+        "name": "Google DeepMind Blog",
+        "count": 8
       },
       {
         "name": "Google AI Blog",
@@ -800,11 +834,7 @@
       },
       {
         "name": "NVIDIA Generative AI Blog",
-        "count": 5
-      },
-      {
-        "name": "Hacker News",
-        "count": 1
+        "count": 6
       }
     ]
   },
