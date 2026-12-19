@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2026-12-18T06:08:02.611Z",
-  "total": 2943,
+  "generatedAt": "2026-12-19T05:53:31.297Z",
+  "total": 2973,
   "dates": [
+    "2026-12-19",
     "2026-12-18",
     "2026-12-17",
     "2026-12-16",
@@ -36214,6 +36215,379 @@
     {
       "id": "932a0b1719be",
       "date": "2026-12-18",
+      "title": "How to Train a Cross-Embodiment Robot Navigation Policy with AI Agents",
+      "summary": "Navigation enables a robot to turn perception and motion into purposeful autonomy. Unlike locomotion, which produces stable movement, navigation must be used t…",
+      "url": "https://developer.nvidia.com/blog/how-to-train-a-cross-embodiment-robot-navigation-policy-with-ai-agents",
+      "sourceName": "NVIDIA Generative AI Blog",
+      "section": "insights",
+      "topics": [
+        "agent",
+        "robotics"
+      ],
+      "heatScore": 58.7
+    },
+    {
+      "id": "4de2c1dbec11",
+      "date": "2026-12-19",
+      "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频",
+      "summary": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型。",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "sourceName": "AI HOT 日报",
+      "section": "models",
+      "topics": [
+        "multimodal"
+      ],
+      "heatScore": 76.2
+    },
+    {
+      "id": "7f8f9661cba8",
+      "date": "2026-12-19",
+      "title": "Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行",
+      "summary": "Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，在单张消费级 GPU 上实现同类最佳 Agentic 和编码性能，官方称达到此前需要数千亿参数模型才有的水平。",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "sourceName": "AI HOT 日报",
+      "section": "models",
+      "topics": [
+        "opensource",
+        "agent",
+        "multimodal",
+        "infra"
+      ],
+      "heatScore": 76.2
+    },
+    {
+      "id": "4b0e58662c8d",
+      "date": "2026-12-19",
+      "title": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型",
+      "summary": "Google DeepMind 宣布新模型上线，配备 minimal thinking level 以更快处理简单请求，代码编辑更干净、分析更锐利。该模型在 Gemini App 中更擅长多步任务，现已成为 Gemini agent 的默认模型，并正在 Gemini API、Google AI Studio、Goog…",
+      "url": "https://x.com/GoogleDeepMind/status/2133963961175314607",
+      "sourceName": "AI HOT 日报",
+      "section": "models",
+      "topics": [
+        "agent"
+      ],
+      "heatScore": 76.2
+    },
+    {
+      "id": "aa710ef75bfe",
+      "date": "2026-12-19",
+      "title": "Announcing our partnership with the Republic of Korea",
+      "summary": "Google DeepMind and Korea partner to accelerate scientific breakthroughs using frontier AI models",
+      "url": "https://deepmind.google/blog/announcing-our-partnership-with-the-republic-of-korea",
+      "sourceName": "Google DeepMind Blog",
+      "section": "models",
+      "topics": [],
+      "heatScore": 75.5
+    },
+    {
+      "id": "d05bb7e14b45",
+      "date": "2026-12-19",
+      "title": "Co-Scientist: A multi-agent AI partner to accelerate research",
+      "summary": "Introducing Co-Scientist, a collaborative AI partner built with Gemini to help researchers accelerate scientific breakthroughs.",
+      "url": "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research",
+      "sourceName": "Google DeepMind Blog",
+      "section": "models",
+      "topics": [
+        "agent"
+      ],
+      "heatScore": 74.5
+    },
+    {
+      "id": "08e0bbd00391",
+      "date": "2026-12-19",
+      "title": "Introducing Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber",
+      "summary": "We’re introducing new Gemini models, including Gemini 3.6 Flash, 3.5 Flash-Lite and 3.5 Flash Cyber.",
+      "url": "https://deepmind.google/blog/introducing-gemini-3-6-flash-3-5-flash-lite-and-3-5-flash-cyber",
+      "sourceName": "Google DeepMind Blog",
+      "section": "models",
+      "topics": [],
+      "heatScore": 71.5
+    },
+    {
+      "id": "03c34c9b67ba",
+      "date": "2026-12-19",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "sourceName": "Google AI Blog",
+      "section": "products",
+      "topics": [
+        "multimodal"
+      ],
+      "heatScore": 73.5
+    },
+    {
+      "id": "3cfa61574ee8",
+      "date": "2026-12-19",
+      "title": "How to Carry User Identity Across Federated Kubernetes and AI Platforms",
+      "summary": "Modern AI platforms are no longer a single application behind one login screen. A user may start in a central portal, open a governed dataset, launch a noteboo…",
+      "url": "https://developer.nvidia.com/blog/how-to-carry-user-identity-across-federated-kubernetes-and-ai-platforms",
+      "sourceName": "NVIDIA Generative AI Blog",
+      "section": "products",
+      "topics": [],
+      "heatScore": 72.7
+    },
+    {
+      "id": "325356b3dadb",
+      "date": "2026-12-19",
+      "title": "New updates to SynthID Detector",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+      "sourceName": "Google AI Blog",
+      "section": "products",
+      "topics": [],
+      "heatScore": 71.5
+    },
+    {
+      "id": "eec351c818b3",
+      "date": "2026-12-19",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "sourceName": "Google AI Blog",
+      "section": "products",
+      "topics": [],
+      "heatScore": 71.5
+    },
+    {
+      "id": "323e16a4007d",
+      "date": "2026-12-19",
+      "title": "The latest AI news we announced in November 2026",
+      "summary": "Here are Google’s latest AI updates from November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+      "sourceName": "Google AI Blog",
+      "section": "products",
+      "topics": [],
+      "heatScore": 71.5
+    },
+    {
+      "id": "3c2f034a19fd",
+      "date": "2026-12-19",
+      "title": "Empowering India’s next generation of innovators with ATL Saathi",
+      "summary": "Google and AIM launched ATL Saathi, a Gemini-powered AI tool empowering Indian educators in robotics labs.",
+      "url": "https://deepmind.google/blog/empowering-indias-next-generation-of-innovators-with-atl-saathi",
+      "sourceName": "Google DeepMind Blog",
+      "section": "products",
+      "topics": [
+        "robotics"
+      ],
+      "heatScore": 71.5
+    },
+    {
+      "id": "e83da0bd59ba",
+      "date": "2026-12-19",
+      "title": "Investing in multi-agent AI safety research",
+      "summary": "Google DeepMind and partners announce a $10M funding call for multi-agent safety research.",
+      "url": "https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research",
+      "sourceName": "Google DeepMind Blog",
+      "section": "industry",
+      "topics": [
+        "funding",
+        "agent",
+        "safety"
+      ],
+      "heatScore": 74.5
+    },
+    {
+      "id": "e1ffff448939",
+      "date": "2026-12-19",
+      "title": "Google DeepMind and A24 announce first-of-its-kind research partnership",
+      "summary": "来自 Google DeepMind Blog 的今日 AI 动态，点击查看完整内容。",
+      "url": "https://deepmind.google/blog/google-deepmind-and-a24-announce-first-of-its-kind-research-partnership",
+      "sourceName": "Google DeepMind Blog",
+      "section": "industry",
+      "topics": [],
+      "heatScore": 68.5
+    },
+    {
+      "id": "025818354759",
+      "date": "2026-12-19",
+      "title": "Introducing NV-Reason-CT Open 3D CT VLM for Radiologist Chain-of-Thought Reasoning",
+      "summary": "Radiology AI has made remarkable strides in detecting abnormalities across chest X-rays, pathology slides, and 2D scans. Yet one of the most clinically rich an…",
+      "url": "https://developer.nvidia.com/blog/introducing-nv-reason-ct-open-3d-ct-vlm-for-radiologist-chain-of-thought-reasoning",
+      "sourceName": "NVIDIA Generative AI Blog",
+      "section": "industry",
+      "topics": [],
+      "heatScore": 65.7
+    },
+    {
+      "id": "44e9bdec188d",
+      "date": "2026-12-19",
+      "title": "Five Ways NVIDIA Co-Design Maximizes the Value of Every Byte in the AI Factory",
+      "summary": "In an AI factory, high bandwidth memory (HBM)is the fastest, most expensive, and most contested memory tier. Every byte spent on a redundant weight copy, an...",
+      "url": "https://developer.nvidia.com/blog/five-ways-nvidia-co-design-maximizes-the-value-of-every-byte-in-the-ai-factory",
+      "sourceName": "NVIDIA Generative AI Blog",
+      "section": "industry",
+      "topics": [
+        "infra"
+      ],
+      "heatScore": 58.7
+    },
+    {
+      "id": "5ae7ef4896fe",
+      "date": "2026-12-19",
+      "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+      "summary": "Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents…",
+      "url": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain",
+      "sourceName": "NVIDIA Generative AI Blog",
+      "section": "industry",
+      "topics": [
+        "agent",
+        "infra"
+      ],
+      "heatScore": 57.7
+    },
+    {
+      "id": "d729e41a6311",
+      "date": "2026-12-19",
+      "title": "Partnerships",
+      "summary": "来自 Anthropic News 的今日 AI 动态，点击查看完整内容。",
+      "url": "https://www.anthropic.com/news/partnerships",
+      "sourceName": "Anthropic News",
+      "section": "industry",
+      "topics": [],
+      "heatScore": 57.3
+    },
+    {
+      "id": "197a0c6743a0",
+      "date": "2026-12-19",
+      "title": "Google 用 Gemini 驱动的 Cogentic 系统在数论、博弈论等领域取得多项数学证明突破",
+      "summary": "Google Research 发布博客，介绍基于 Gemini 4 Argon、Gemini 4 Carbon、Gemini 4 Neon 的多智能体系统 Cogentic 在数学与理论计算机科学多项开放问题上取得进展。",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini",
+      "sourceName": "AI HOT 日报",
+      "section": "papers",
+      "topics": [
+        "agent"
+      ],
+      "heatScore": 75.2
+    },
+    {
+      "id": "302cf4282c53",
+      "date": "2026-12-19",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "sourceName": "Google AI Blog",
+      "section": "papers",
+      "topics": [
+        "funding",
+        "benchmark"
+      ],
+      "heatScore": 70.5
+    },
+    {
+      "id": "9043d0f2c309",
+      "date": "2026-12-19",
+      "title": "Google DeepMind 用 AlphaProof Code 对 Signal 加密代码完成机器码级形式化验证",
+      "summary": "Google DeepMind 发布论文，用 AlphaProof Code 数学证明 Signal 的加密有效，即只有发送方和接收方能读取消息，即使攻击者控制网络和 Signal 服务器。",
+      "url": "https://x.com/rohanpaul_ai/status/2133782186000310464",
+      "sourceName": "AI HOT 日报",
+      "section": "papers",
+      "topics": [],
+      "heatScore": 70.2
+    },
+    {
+      "id": "678e20648aeb",
+      "date": "2026-12-19",
+      "title": "Google 论文指出欧盟 DMA 搜索数据共享的匿名化措施无法保护用户隐私",
+      "summary": "Google Research 发布论文《How Not to Anonymize Search Logs》，评估欧盟委员会针对 DMA 要求的搜索数据匿名化技术措施，结论是不足以保护用户隐私。",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
+      "sourceName": "AI HOT 日报",
+      "section": "papers",
+      "topics": [],
+      "heatScore": 70.2
+    },
+    {
+      "id": "0443cac45840",
+      "date": "2026-12-19",
+      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+      "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+      "url": "https://deepmind.google/blog/introducing-alphaproof-code",
+      "sourceName": "Google DeepMind Blog",
+      "section": "papers",
+      "topics": [
+        "agent"
+      ],
+      "heatScore": 67.5
+    },
+    {
+      "id": "10c341ded467",
+      "date": "2026-12-19",
+      "title": "Introducing SynthID Bio",
+      "summary": "Proof of concept for watermarking AI-generated proteins while preserving biological function.",
+      "url": "https://deepmind.google/blog/introducing-synthid-bio",
+      "sourceName": "Google DeepMind Blog",
+      "section": "papers",
+      "topics": [],
+      "heatScore": 67.5
+    },
+    {
+      "id": "d42e193353c6",
+      "date": "2026-12-19",
+      "title": "OpenAI 解析 ChatGPT Intelligent UI 的构建过程",
+      "summary": "OpenAI 发文解析如何为 ChatGPT 构建 Intelligent UI，一种可为每个答案生成专属交互界面的响应系统，被称为 ChatGPT 响应系统自上线以来最大更新之一。",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "sourceName": "AI HOT 日报",
+      "section": "insights",
+      "topics": [],
+      "heatScore": 71.2
+    },
+    {
+      "id": "730150607c4b",
+      "date": "2026-12-19",
+      "title": "Jan Leike 转发 Neel Nanda 从 Google 辞职：AI 发展过快，需放缓开发、加快安全",
+      "summary": "Jan Leike 转发 Neel Nanda 的动态：Nanda 今日从 Google 辞职，此前领导可解释性团队 3 年，认为该领域无法及时解决 AI 安全与可解释性问题，AI 发展过快，亟需放缓开发、加快安全研究，并将转向争取时间的工作。Leike 评价称这是对齐与安全研究同事中越来越普遍的情绪。",
+      "url": "https://x.com/janleike/status/2134043129854714321",
+      "sourceName": "AI HOT 日报",
+      "section": "insights",
+      "topics": [
+        "safety"
+      ],
+      "heatScore": 63.2
+    },
+    {
+      "id": "dc16d65cde2e",
+      "date": "2026-12-19",
+      "title": "卡兹克分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流",
+      "summary": "卡兹克完整分享其用 GPT-6.3 Astra 通过 3D 建模复原圆明园的工作流，此前相关视频在单视频号获得近千万播放并登上微博热搜第一。文章给出两段可直接复用的 Prompt，并总结实例化将 Blender 采样内存从 33GB 降到 2GB、模块化工程、自动化性能检查、先糙后精渲染及渲染农场等踩坑经验；",
+      "url": "https://mp.weixin.qq.com/s/S6P9gXTWy1r9B7qc46KfTQ",
+      "sourceName": "AI HOT 日报",
+      "section": "insights",
+      "topics": [
+        "multimodal"
+      ],
+      "heatScore": 60.2
+    },
+    {
+      "id": "d38af08203e8",
+      "date": "2026-12-19",
+      "title": "How NVIDIA Uses AI Agents to Streamline AI Factory Operations",
+      "summary": "As GPU clusters scale, operations span compute, network, hardware, and scheduling. Site reliability engineers (SREs) often have to examine multiple dashboards.…",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-uses-ai-agents-to-streamline-ai-factory-operations",
+      "sourceName": "NVIDIA Generative AI Blog",
+      "section": "insights",
+      "topics": [
+        "agent",
+        "infra"
+      ],
+      "heatScore": 58.7
+    },
+    {
+      "id": "518596e1386d",
+      "date": "2026-12-19",
+      "title": "How to Use AI Agents to Prepare 3D Scenes for Simulation",
+      "summary": "Agentic AI workflows can be used to prepare and validate digital twins for physical AI systems. Agents can inspect 3D scenes, author simulation-relevant data i…",
+      "url": "https://developer.nvidia.com/blog/how-to-use-ai-agents-to-prepare-3d-scenes-for-simulation",
+      "sourceName": "NVIDIA Generative AI Blog",
+      "section": "insights",
+      "topics": [
+        "agent"
+      ],
+      "heatScore": 58.7
+    },
+    {
+      "id": "932a0b1719be",
+      "date": "2026-12-19",
       "title": "How to Train a Cross-Embodiment Robot Navigation Policy with AI Agents",
       "summary": "Navigation enables a robot to turn perception and motion into purposeful autonomy. Unlike locomotion, which produces stable movement, navigation must be used t…",
       "url": "https://developer.nvidia.com/blog/how-to-train-a-cross-embodiment-robot-navigation-policy-with-ai-agents",
