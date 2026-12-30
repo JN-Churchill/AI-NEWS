@@ -5,8 +5,15 @@
     <link>http://localhost:3000/</link>
     <description>每天自动抓取全网 AI 热点，去重打分后生成一份五分钟读完的 AI 日报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 07:52:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:34:02 GMT</lastBuildDate>
     <atom:link href="http://localhost:3000/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026-12-30 AI 日报 · 27 条热点</title>
+      <link>http://localhost:3000/daily/2026-12-30/</link>
+      <guid isPermaLink="true">http://localhost:3000/daily/2026-12-30/</guid>
+      <pubDate>Wed, 30 Dec 2026 07:34:00 GMT</pubDate>
+      <description>本期从 329 条候选信号中筛出 27 条，覆盖 模型发布、产品发布、行业动态 等方向，帮你五分钟掌握今日 AI 关键变化。</description>
+    </item>
     <item>
       <title>2026-12-29 AI 日报 · 27 条热点</title>
       <link>http://localhost:3000/daily/2026-12-29/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">http://localhost:3000/daily/2026-11-28/</guid>
       <pubDate>Sat, 28 Nov 2026 08:38:28 GMT</pubDate>
       <description>本期从 337 条候选信号中筛出 29 条，覆盖 模型发布、产品发布、行业动态 等方向，帮你五分钟掌握今日 AI 关键变化。</description>
-    </item>
-    <item>
-      <title>2026-11-27 AI 日报 · 30 条热点</title>
-      <link>http://localhost:3000/daily/2026-11-27/</link>
-      <guid isPermaLink="true">http://localhost:3000/daily/2026-11-27/</guid>
-      <pubDate>Fri, 27 Nov 2026 09:23:01 GMT</pubDate>
-      <description>本期从 343 条候选信号中筛出 30 条，覆盖 模型发布、产品发布、行业动态 等方向，帮你五分钟掌握今日 AI 关键变化。</description>
     </item>
   </channel>
 </rss>
